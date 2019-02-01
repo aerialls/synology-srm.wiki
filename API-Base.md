@@ -2,7 +2,11 @@ List of endpoints available in the API Base.
 
 ***
 
-`result = client.base.info()`
+### `info`
+List all available API endpoints.
+```python
+result = client.base.info()
+```
 ```javascript
 {
     "SYNO.API.Auth": {
