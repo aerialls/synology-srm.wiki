@@ -2,6 +2,49 @@ List of endpoints available in the API Core.
 
 ***
 
+### `ddns_extip`
+Get the external IPv4 and IPv6 addresses.
+```python
+result = client.core.ddns_extip()
+```
+```javascript
+{
+    'ip': '92.10.197.59',
+    'ipv6': '0:0:0:0:0:0:0:0',
+    'type': 'WAN'
+}
+```
+
+***
+
+### `ddns_record`
+Get the DDNS record.
+```python
+result = client.core.ddns_record()
+```
+```javascript
+{
+    'next_update_time': '2019-02-16 08:52',
+    'records': [
+        {
+            'enable': True,
+            'heartbeat': True,
+            'hostname': 'foobar.synology.me',
+            'id': 'Synology',
+            'ip': '92.10.197.59',
+            'ipv6': '0:0:0:0:0:0:0:0',
+            'lastupdated': '2019-02-15 08:52',
+            'net': 'DEFAULT',
+            'provider': 'Synology',
+            'status': 'service_ddns_normal',
+            'username': 'foobar@gmail.com'
+        }
+    ]
+}
+```
+
+***
+
 ### `system_utilization`
 Get system utilization (cpu, memory, ...).
 ```python
