@@ -42,3 +42,27 @@ result = client.mesh.network_wifidevice()
     [...]
 ]
 ```
+
+***
+
+### `system_info`
+Get the SRM system info.
+```python
+result = client.mesh.system_inf()
+```
+```javascript
+{
+    'nodes': [
+        {
+            'firmware_ver': 'SRM 1.2-7742 Update 5',
+            'is_re': False,
+            'model': 'RT2600ac',
+            'node_id': 0,
+            'sn': '176XXXXXX01',
+            'unique': 'synology_ipq806x_rt2600ac',
+            'uptime': 1833868
+        }
+    ],
+    'total': 1
+}
+```
