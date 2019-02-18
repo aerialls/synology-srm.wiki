@@ -48,7 +48,7 @@ result = client.mesh.network_wifidevice()
 ### `system_info`
 Get the SRM system info.
 ```python
-result = client.mesh.system_inf()
+result = client.mesh.system_info()
 ```
 ```javascript
 {
