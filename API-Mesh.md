@@ -59,7 +59,7 @@ result = client.mesh.system_info()
             'model': 'RT2600ac',
             'node_id': 0,
             'sn': '176XXXXXX01',
-            'unique': 'synology_ipq806x_rt2600ac',
+            'unique': 'synology_ixxx6x_rt2600ac',
             'uptime': 1833868
         }
     ],
