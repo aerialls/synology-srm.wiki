@@ -138,3 +138,47 @@ result = client.core.system_utilization()
     "time": 1548882854
 }
 ```
+
+***
+
+### `network_nsm_device`
+Get the list of all devices connected to the network.
+```python
+# Get all devices (connected or not)
+result = client.core.network_nsm_device()
+# Get only connected devices
+result = client.core.network_nsm_device(True)
+# Get only non-connected devices
+result = client.core.network_nsm_device(False)
+```
+```javascript
+[
+    {
+        'band': '5G',
+        'connection': 'wifi',
+        'current_rate': 144,
+        'dev_type': 'others',
+        'hostname': 'TV',
+        'ip6_addr': '',
+        'ip_addr': '10.10.10.244',
+        'is_baned': True,
+        'is_beamforming_on': False,
+        'is_guest': False,
+        'is_high_qos': False,
+        'is_low_qos': False,
+        'is_manual_dev_type': False,
+        'is_manual_hostname': True,
+        'is_online': True,
+        'is_parental_controled': False,
+        'is_qos': False,
+        'is_wireless': True,
+        'mac': '7c:92:e5:1f:b7:0a',
+        'max_rate': 300,
+        'rate_quality': 'middle',
+        'signalstrength': 86,
+        'transferRXRate': 142,
+        'transferTXRate': 299
+    },
+    [...]
+]
+```
