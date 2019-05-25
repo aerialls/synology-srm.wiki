@@ -144,12 +144,17 @@ result = client.core.system_utilization()
 ### `network_nsm_device`
 Get the list of all devices connected to the network.
 ```python
-# Get all devices (connected or not)
+# Get all devices
 result = client.core.network_nsm_device()
 # Get only connected devices
-result = client.core.network_nsm_device(True)
+result = client.core.network_nsm_device({'is_online': True})
 # Get only non-connected devices
-result = client.core.network_nsm_device(False)
+result = client.core.network_nsm_device({'is_online': False})
+# Get only Wi-Fi connected devices
+result = client.core.network_nsm_device({
+    'is_online': False,
+    'connection': 'wifi',
+})
 ```
 ```javascript
 [
