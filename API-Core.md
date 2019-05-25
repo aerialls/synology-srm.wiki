@@ -152,7 +152,7 @@ result = client.core.network_nsm_device({'is_online': True})
 result = client.core.network_nsm_device({'is_online': False})
 # Get only Wi-Fi connected devices
 result = client.core.network_nsm_device({
-    'is_online': False,
+    'is_online': True,
     'connection': 'wifi',
 })
 ```
