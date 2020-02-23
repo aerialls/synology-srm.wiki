@@ -187,3 +187,51 @@ result = client.core.network_nsm_device({
     [...]
 ]
 ```
+
+***
+
+### `ngfw_traffic`
+Gets network traffic statistics for the specified interval.
+```python
+# Get live traffic
+result = client.core.ngfw_traffic('live')
+# Get traffic for the previous 24 hours
+result = client.core.ngfw_traffic('day')
+```
+```javascript
+[
+    {
+        'deviceID': '64:0d:50:d6:0b:c7',
+        'download': 110,
+        'download_packets': 0,
+        'recs': [
+            {
+                'download': 110,
+                'download_packets': 0,
+                'protocollist': [
+                    {
+                        'download': 51,
+                        'download_packets': 0,
+                        'protocol': 120,
+                        'upload': 39,
+                        'upload_packets': 0
+                    },
+                    {
+                        'download': 59,
+                        'download_packets': 0,
+                        'protocol': 220,
+                        'upload': 39,
+                        'upload_packets': 0
+                    }
+                ],
+                'time': 1582464854,
+                'upload': 78,
+                'upload_packets': 0
+            }
+        ],
+        'upload': 78,
+        'upload_packets': 0
+    },
+    [...]
+]
+```
