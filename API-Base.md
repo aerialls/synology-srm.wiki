@@ -2,10 +2,10 @@ List of endpoints available in the API Base.
 
 ***
 
-### `encryption`
+### `getinfo_encryption`
 Get the API encryption information.
 ```python
-result = client.base.encryption()
+result = client.base.getinfo_encryption()
 ```
 ```javascript
 {
@@ -18,10 +18,10 @@ result = client.base.encryption()
 
 ***
 
-### `info`
+### `query_info`
 List all available API endpoints.
 ```python
-result = client.base.info()
+result = client.base.query_info()
 ```
 ```javascript
 {
