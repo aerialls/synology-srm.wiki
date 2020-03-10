@@ -2,10 +2,10 @@ List of endpoints available in the API Mesh.
 
 ***
 
-### `network_wanstatus`
+### `get_network_wanstatus`
 Get the WAN interface status.
 ```python
-result = client.mesh.network_wanstatus()
+result = client.mesh.get_network_wanstatus()
 ```
 ```javascript
 {
@@ -45,10 +45,10 @@ result = client.mesh.network_wifidevice()
 
 ***
 
-### `system_info`
+### `get_network_wifidevice`
 Get the SRM system info.
 ```python
-result = client.mesh.system_info()
+result = client.mesh.get_network_wifidevice()
 ```
 ```javascript
 {
