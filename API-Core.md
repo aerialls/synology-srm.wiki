@@ -2,10 +2,10 @@ List of endpoints available in the API Core.
 
 ***
 
-### `ddns_extip`
+### `list_ddns_extip`
 Get the external IPv4 and IPv6 addresses.
 ```python
-result = client.core.ddns_extip()
+result = client.core.list_ddns_extip()
 ```
 ```javascript
 {
@@ -17,10 +17,10 @@ result = client.core.ddns_extip()
 
 ***
 
-### `ddns_record`
+### `list_ddns_record`
 Get the DDNS record.
 ```python
-result = client.core.ddns_record()
+result = client.core.list_ddns_record()
 ```
 ```javascript
 {
@@ -45,10 +45,10 @@ result = client.core.ddns_record()
 
 ***
 
-### `system_utilization`
+### `get_system_utilization`
 Get system utilization (cpu, memory, ...).
 ```python
-result = client.core.system_utilization()
+result = client.core.get_system_utilization()
 ```
 ```javascript
 {
@@ -141,17 +141,17 @@ result = client.core.system_utilization()
 
 ***
 
-### `network_nsm_device`
+### `get_network_nsm_device`
 Get the list of all devices connected to the network.
 ```python
 # Get all devices
-result = client.core.network_nsm_device()
+result = client.core.get_network_nsm_device()
 # Get only connected devices
-result = client.core.network_nsm_device({'is_online': True})
+result = client.core.get_network_nsm_device({'is_online': True})
 # Get only non-connected devices
-result = client.core.network_nsm_device({'is_online': False})
+result = client.core.get_network_nsm_device({'is_online': False})
 # Get only Wi-Fi connected devices
-result = client.core.network_nsm_device({
+result = client.core.get_network_nsm_device({
     'is_online': True,
     'connection': 'wifi',
 })
@@ -190,13 +190,13 @@ result = client.core.network_nsm_device({
 
 ***
 
-### `ngfw_traffic`
+### `get_ngfw_traffic`
 Gets network traffic statistics for the specified interval.
 ```python
 # Get live traffic
-result = client.core.ngfw_traffic('live')
+result = client.core.get_ngfw_traffic('live')
 # Get traffic for the previous 24 hours
-result = client.core.ngfw_traffic('day')
+result = client.core.get_ngfw_traffic('day')
 ```
 ```javascript
 [
@@ -234,4 +234,50 @@ result = client.core.ngfw_traffic('day')
     },
     [...]
 ]
+```
+
+***
+
+### `list_certificate`
+List all TLS certificates setup in the router.
+```python
+result = client.core.list_certificate()
+```
+```javascript
+[
+    {
+        'issuer': {
+            'city': 'Taipei',
+            'common_name': 'Synology Inc. CA',
+            'country': 'TW',
+            'department': 'Certificate Authority',
+            'email': 'product@synology.com',
+            'organization': 'Synology Inc.',
+            'state': 'Taiwan'
+        },
+        'signature_algorithm': 'sha256WithRSAEncryption',
+        'subject': {
+            'city': 'Taipei',
+            'common_name': 'Synology Inc. CA',
+            'country': 'TW',
+            'department': 'Certificate Authority',
+            'email': 'product@synology.com',
+            'organization': 'Synology Inc.',
+            'state': 'Taiwan'
+        },
+        'type': 'root_cert'
+    },
+    [...]
+]
+```
+
+***
+
+### `export_certificate`
+Download all TLS certificates in a ZIP file.
+```python
+result = client.core.export_certificate(path='/var/backup/certificate.zip')
+```
+```
+N/A
 ```
