@@ -276,7 +276,7 @@ result = client.core.list_certificate()
 ### `export_certificate`
 Download all TLS certificates in a ZIP file.
 ```python
-result = client.core.export_certificate(path='/var/backup/certificate.zip')
+client.core.export_certificate(path='/var/backup/certificate.zip')
 ```
 ```
 N/A
